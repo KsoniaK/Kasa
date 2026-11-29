@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/Kechit_Sonia_Kasa_11-2022/static/css/main.160d3756.css",
-    "main.js": "/Kechit_Sonia_Kasa_11-2022/static/js/main.90a28747.js",
-    "static/media/a_propos.png": "/Kechit_Sonia_Kasa_11-2022/static/media/a_propos.f3c06c113eb0a6f016f4.png",
-    "static/media/header_accueil.png": "/Kechit_Sonia_Kasa_11-2022/static/media/header_accueil.1347937c21825536f5c5.png",
-    "index.html": "/Kechit_Sonia_Kasa_11-2022/index.html",
-    "main.160d3756.css.map": "/Kechit_Sonia_Kasa_11-2022/static/css/main.160d3756.css.map",
-    "main.90a28747.js.map": "/Kechit_Sonia_Kasa_11-2022/static/js/main.90a28747.js.map"
+    "main.css": "/Kasa/static/css/main.160d3756.css",
+    "main.js": "/Kasa/static/js/main.bae78baf.js",
+    "static/media/a_propos.png": "/Kasa/static/media/a_propos.f3c06c113eb0a6f016f4.png",
+    "static/media/header_accueil.png": "/Kasa/static/media/header_accueil.1347937c21825536f5c5.png",
+    "index.html": "/Kasa/index.html",
+    "main.160d3756.css.map": "/Kasa/static/css/main.160d3756.css.map",
+    "main.bae78baf.js.map": "/Kasa/static/js/main.bae78baf.js.map"
   },
   "entrypoints": [
     "static/css/main.160d3756.css",
-    "static/js/main.90a28747.js"
+    "static/js/main.bae78baf.js"
   ]
 }
